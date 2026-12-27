@@ -109,9 +109,3 @@ I also gained practical experience with:
 - Handling dynamic routes in Next.js.
 - Designing tables, forms, and modals using Tailwind CSS.
 - Organizing a project into separate components and folders.
-
-## Final Note
-
-This project was developed as part of a practical task assignment. My goal was to build something simple, functional, and easy to navigate while getting hands-on experience with modern frontend technologies.
-
-Thanks for taking the time to check out my project!
